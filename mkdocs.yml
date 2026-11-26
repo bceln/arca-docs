@@ -97,6 +97,7 @@ nav:
     - Usage statistics: how-to/statistics/statistics.md
     - Displaying usage data: how-to/display/usage.md
     - OAI-PMH harvesting: how-to/exposure/oai-pmh.md
+    - Metatags: how-to/exposure/metatag.md
   - Troubleshooting:
     - Troubleshooting: troubleshooting/troubleshooting.md
     - FAQs: troubleshooting/faqs.md

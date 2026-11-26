@@ -30,6 +30,8 @@ If you want to Library and Archives Canada to harvest your theses for Theses Can
 
 LAC is looking for certain fields in their OAI-PMH response, which are configured for you in the Metatag module (`admin/config/search/metatag/node`). "The Library and Archives Canada (LAC) section" should already be populated, but you may make tweaks to it if needed.
 
+Provide LAC with your OAI endpoint and the `oai_lac` metadataPrefix: `https://yoursite.arcabc.ca/oai/request?verb=ListSets&metadataPrefix=oai_lac`.
+
 ## Special considerations for EDS (EBSCO Discovery Service)
 
 Many Arca partners include their repositories in their EDS implementations. Following are the questions EBSCO will ask about your repository, with some answers to assist you.

@@ -72,7 +72,7 @@ Blocks are chunks of content that might be produced by Menus, Views, or even man
 
 **Instructions:**
 
-To remove a block:
+To disable a block:
 
 - In the admin menu, go to `Structure -> Block Layout` (`/admin/structure/block`)
 - Find the title of the block you want to remove, click the dropdown menu on the right, and click `Disable`.
