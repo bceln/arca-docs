@@ -14,7 +14,7 @@
         <link rel="prev" href="../../display/usage/">
       
       
-        <link rel="next" href="../../../troubleshooting/troubleshooting/">
+        <link rel="next" href="../metatag/">
       
       
         
@@ -1948,6 +1948,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../metatag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Metatags
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -2173,6 +2201,7 @@
 <h2 id="theses-canada-harvesting">Theses Canada Harvesting<a class="headerlink" href="#theses-canada-harvesting" title="Permanent link">&para;</a></h2>
 <p>If you want to Library and Archives Canada to harvest your theses for Theses Canada, you'll need to make sure that the <code>oai_lac</code> field is set in your OAI-PMH configuration (<code>admin/config/services/rest/oai-pmh</code>).</p>
 <p>LAC is looking for certain fields in their OAI-PMH response, which are configured for you in the Metatag module (<code>admin/config/search/metatag/node</code>). "The Library and Archives Canada (LAC) section" should already be populated, but you may make tweaks to it if needed.</p>
+<p>Provide LAC with your OAI endpoint and the <code>oai_lac</code> metadataPrefix: <code>https://yoursite.arcabc.ca/oai/request?verb=ListSets&amp;metadataPrefix=oai_lac</code>.</p>
 <h2 id="special-considerations-for-eds-ebsco-discovery-service">Special considerations for EDS (EBSCO Discovery Service)<a class="headerlink" href="#special-considerations-for-eds-ebsco-discovery-service" title="Permanent link">&para;</a></h2>
 <p>Many Arca partners include their repositories in their EDS implementations. Following are the questions EBSCO will ask about your repository, with some answers to assist you.</p>
 <ol>
