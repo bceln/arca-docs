@@ -11,6 +11,10 @@
         <link rel="canonical" href="https://bceln.github.io/arca-docs/how-to/exposure/metatag/">
       
       
+        <link rel="prev" href="../oai-pmh/">
+      
+      
+        <link rel="next" href="../../../troubleshooting/troubleshooting/">
       
       
         
@@ -1746,18 +1750,20 @@
       
   
   
+    
   
   
+  
     
     
     
     
     
-    <li class="md-nav__item md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" checked>
         
           
           <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
@@ -1778,7 +1784,7 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_8">
             <span class="md-nav__icon md-icon"></span>
             
@@ -1868,6 +1874,103 @@
   
 
       </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Metatags
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Metatags
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#search-engine-customization" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Search engine customization
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#google-scholar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Google Scholar
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
     </li>
   
 
@@ -2027,6 +2130,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#google-scholar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Google Scholar
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2065,6 +2179,73 @@
 <p>This is important for search engine optimization, Google Scholar harvesting, automatic page previews in social sharing, and other functions.</p>
 <p>While it mostly works out of the box, you need to do some configuration to customize its actions.</p>
 <h2 id="search-engine-customization">Search engine customization<a class="headerlink" href="#search-engine-customization" title="Permanent link">&para;</a></h2>
+<p>Search engines look for various meta tags that allow them to more readily classify your content. Make sure that the various fields in your Global (<code>admin/config/search/metatag/global</code>) and Content (<code>admin/config/search/metatag/node</code>) configurations are populated with the appropriate tokens. </p>
+<p>If a field is empty and you want it populated, click the "Browse available tokens" link near the top of the page to get a list of tokens and their meanings, which you can paste into a given field.</p>
+<h2 id="google-scholar">Google Scholar<a class="headerlink" href="#google-scholar" title="Permanent link">&para;</a></h2>
+<p>In both the "Global" (<code>admin/config/search/metatag/global</code>) and "Content" sections (/admin/config/search/metatag/node), make sure the "Citation PDF URL" option is toggled ON.</p>
+<p>Your Google Scholar fields should be pre-populated, but they should look like this:</p>
+<table>
+<thead>
+<tr>
+<th>Title</th>
+<th>[node:title]</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Author</td>
+<td>[islandoratokens:agent_author]</td>
+</tr>
+<tr>
+<td>Publication date</td>
+<td>[node:field_origin_information:0:entity:field_date_issued]</td>
+</tr>
+<tr>
+<td>Jounral title</td>
+<td>[node:field_publication_volume_title]</td>
+</tr>
+<tr>
+<td>ISSN</td>
+<td>[node:field_issn]</td>
+</tr>
+<tr>
+<td>ISBN</td>
+<td>[node:field_isbn]</td>
+</tr>
+<tr>
+<td>Volume</td>
+<td>[node:field_publication_number]</td>
+</tr>
+<tr>
+<td>Issue</td>
+<td>[node:field_publication_number]</td>
+</tr>
+<tr>
+<td>First page</td>
+<td>[node:field_extent_first_page]</td>
+</tr>
+<tr>
+<td>Last page</td>
+<td>[node:field_extent_last_page]</td>
+</tr>
+<tr>
+<td>Dissertation institution</td>
+<td>[node:field_institution]</td>
+</tr>
+<tr>
+<td>Technical report institution</td>
+<td>[node:field_institution]</td>
+</tr>
+<tr>
+<td>Technical report number</td>
+<td>[node:field_publication_number]</td>
+</tr>
+<tr>
+<td>PDF URL</td>
+<td>[islandoratokens:pdf_url]</td>
+</tr>
+</tbody>
+</table>
 
 
 
